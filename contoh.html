@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>APK BUG LAVENDOZ V5</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4f46e5, #3b82f6);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .product {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .product h2 {
+            margin-bottom: 10px;
+        }
+
+        .product p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            display: block;
+            font-weight: bold;
+            color: #4f46e5;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background: #4f46e5;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4338ca;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #e5e7eb;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>APK BUG LAVENDOZ V5</h1>
+    <p>APK BUG MURAH DAN GACOR</p>
+</header>
+
+<section class="products">
+    <div class="product">
+        <h2>ACCES 1 BULAN</h2>
+        <p>USER BIASA</p>
+        <span class="price">Rp 35.000</span>
+        <button onclick="buy('Ebook Coding Pemula')">Beli Sekarang</button>
+    </div>
+
+    <div class="product">
+        <h2>ACCES PERMANEN</h2>
+        <p>USER BIASA</p>
+        <span class="price">Rp 80.000</span>
+        <button onclick="buy('Template Website')">Beli Sekarang</button>
+    </div>
+
+    <div class="product">
+        <h2>RESSELER 1 BULAN</h2>
+        <p>AKSES VIP (can use all staff senders) </p>
+        <span class="price">Rp 90.000</span>
+        <button onclick="buy('Source Code Premium')">Beli Sekarang</button>
+    </div>
+    
+    <div class="product">
+        <h2>RESSELER PERMANEN</h2>
+        <p>AKSES VIP (can use all staff senders) </p>
+        <span class="price">Rp 150.000</span>
+        <button onclick="buy('Source Code Premium')">Beli Sekarang</button>
+    </div>
+</section>
+
+<footer>
+    <p>APK LAVENDOZ V5 | by Bimzz pengen terbang</p>
+</footer>
+
+<script>
+    function buy(productName) {
+        alert("Anda telah membeli: " + productName);
+    }
+    function buy(product) {
+  alert(
+    "Produk: " + product +
+    "\n\nSilakan lanjutkan pembayaran.\n(Lanjutkan pembayaran di https://telegram.me/BimzSTar)"
+  );
+}
+</script>
+</body>
+</html>
